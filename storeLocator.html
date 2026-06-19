@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <!-- custom css  -->
+    <link rel="stylesheet" href="./storeLocator.css">
+    <link rel="stylesheet" href="./navbar.css">
+
+
+    <!-- font awesome link  --->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!-- bootstrap link  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+<nav class="bk-navbar">
+
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+
+        <!-- Logo -->
+
+        <div>
+            <a href="./index.html">
+                <img src="./burgerlogo.png" alt="Burger King Logo"
+                    class="bk-logo">
+            </a>
+        </div>
+
+        <!-- Delivery Section -->
+
+        <div class="d-flex align-items-center gap-3">
+
+            <div class="delivery-toggle">
+
+                <span class="delivery-active">
+                    Delivery
+                </span>
+
+              <div class="form-check form-switch custom-switch">
+
+  <input
+    class="form-check-input"
+    type="checkbox"
+    role="switch"
+    id="switchCheckChecked"
+    checked>
+
+</div>
+
+                <a href="#" class="delivery-link">
+                    Dine In / Takeaway
+                </a>
+
+            </div>
+
+            <div class="input-group store-search">
+                
+
+                <input
+                    
+                    type="text"
+                    class="form-control"
+                    placeholder="No Stores Nearby">
+                    
+
+            </div>
+
+        </div>
+
+        <!-- Navigation Links -->
+
+        <div class="d-flex align-items-centers">
+
+            <a href="./storeLocator.html"
+                class="customNavItem" style="color: #FF8732;">
+                <i class="fa-solid fa-store"></i>
+                Near By Stores
+            </a>
+
+            <a href="./offer.html"
+                class="customNavItem">
+                <i class="fa-solid fa-percent"></i>
+                King Deals
+            </a>
+
+            <button
+                class="customNavItem btnNoBorder"
+                data-bs-toggle="modal"
+                data-bs-target="#exampleModal">
+                <i class="fa-solid fa-user"></i>
+                Login
+            </button>
+
+            <button
+                class="customNavItem btnNoBorder"
+                onclick="openMessageForCart()">
+               <i class="fa-solid fa-cart-arrow-down"></i>
+                Cart
+            </button>
+
+        </div>
+
+        <!-- Right Icon -->
+
+        <div>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+
+    <div class="customLocatorSearch">
+
+        <div class="container w-50">
+
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" placeholder="Search for Your Location"
+                    aria-label="Store Locator" aria-describedby="basic-addon2">
+                <span class="input-group-text" id="basic-addon2">Detect Your Loaction</span>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- storeLaoction  -->
+
+    <section>
+        <div class="container bg-white p-3 rounded">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Spice Garden Restaurant</h2>
+                    <p class="lead">Store time (11:00AM to 11:00PM)</p>
+                    <p>
+                    <address>
+                        22 University Road, Rajkot, Gujarat 360005
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Grand Palace Hotel</h2>
+                    <p class="lead">Store time (09:00AM to 09:00PM)</p>
+                    <p>
+                    <address>
+                        101 Kalawad Road, Near Race Course, Rajkot, Gujarat 360001
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Royal Crown Hotel</h2>
+                    <p class="lead">Store time (08:00AM to 10:00PM)</p>
+                    <p>
+                    <address>
+                        45 Yagnik Road, Opp. City Mall, Rajkot, Gujarat 360001
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Ocean View Restaurant</h2>
+                    <p class="lead">Store time (10:30AM to 11:30PM)</p>
+                    <p>
+                    <address>
+                        12 Nana Mava Main Road, Rajkot, Gujarat 360004
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Grand Palace Hotel</h2>
+                    <p class="lead">Store time (09:00AM to 09:00PM)</p>
+                    <p>
+                    <address>
+                        101 Kalawad Road, Near Race Course, Rajkot, Gujarat 360001
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Spice Garden Restaurant</h2>
+                    <p class="lead">Store time (11:00AM to 11:00PM)</p>
+                    <p>
+                    <address>
+                        22 University Road, Rajkot, Gujarat 360005
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Ocean View Restaurant</h2>
+                    <p class="lead">Store time (10:30AM to 11:30PM)</p>
+                    <p>
+                    <address>
+                        12 Nana Mava Main Road, Rajkot, Gujarat 360004
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Silver Leaf Hotel</h2>
+                    <p class="lead">Store time (07:00AM to 10:00PM)</p>
+                    <p>
+                    <address>
+                        88 Ring Road, Near Bus Stand, Rajkot, Gujarat 360002
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Tandoori Treat Restaurant</h2>
+                    <p class="lead">Store time (12:00PM to 11:00PM)</p>
+                    <p>
+                    <address>
+                        34 Raiya Road, Rajkot, Gujarat 360007
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Urban Bites Restaurant</h2>
+                    <p class="lead">Store time (10:00AM to 12:00AM)</p>
+                    <p>
+                    <address>
+                        15 Amin Marg, Rajkot, Gujarat 360001
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Skyline Hotel</h2>
+                    <p class="lead">Store time (07:30AM to 10:30PM)</p>
+                    <p>
+                    <address>
+                        51 Jamnagar Highway, Rajkot, Gujarat 360003
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Flavors Restaurant</h2>
+                    <p class="lead">Store time (10:00AM to 11:00PM)</p>
+                    <p>
+                    <address>
+                        90 Patel Colony Main Road, Rajkot, Gujarat 360001
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Green Valley Hotel</h2>
+                    <p class="lead">Store time (08:00AM to 09:30PM)</p>
+                    <p>
+                    <address>
+                        27 Sadhu Vasvani Road, Rajkot, Gujarat 360005
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Saffron Delight Restaurant</h2>
+                    <p class="lead">Store time (11:30AM to 11:30PM)</p>
+                    <p>
+                    <address>
+                        58 Dhebar Road, Rajkot, Gujarat 360002
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+        <div class="container bg-white p-3 rounded mt-2">
+            <div class="d-flex justify-content-between">
+                <div class="leftAddress">
+                    <h2>Blue Orchid Hotel</h2>
+                    <p class="lead">Store time (07:00AM to 10:00PM)</p>
+                    <p>
+                    <address>
+                        120 Kuvadva Road, Rajkot, Gujarat 360003
+                    </address>
+                    </p>
+                    <p><a href="#" class="custoIconOpenNow">Open Now</a></p>
+                </div>
+                <div class="rightIcon">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="DineAndTake d-flex justify-content-around">
+                <div class="">
+                    <a href="">Dine In</a>
+                </div>
+                <div><a href="">Take away </a></div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <!-- Modal -->
+    <div class="modal fade  " id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content " style="background-color: antiquewhite;">
+                <div class="modal-header">
+                    <!-- <h1 class="modal-title fs-5" id="exampleModalLabel"></h1> -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container text-center">
+                        <img src="./assets/logo.png" alt="">
+                        <p><b>LOGIN</b></p>
+                        <p>Enter your phone number to proceed</p>
+                        <div class="login-box">
+
+                            <div class="phone-input">
+                                <span>+91</span>
+                                <input type="text" placeholder="Enter 10 digit mobile number" maxlength="10">
+                            </div>
+
+                            <button class="submit-btn">ENTER 10 DIGIT PHONE NUMBER</button>
+
+                            <div class="divider">or</div>
+
+                            <div class="login-text">Login Using</div>
+
+                            <button class="google-btn">
+                                <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg">
+                                Sign in with Google
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer" style="background-color: orange;">
+                    Lorem ipsum dolor sit, amet <a href="#">Terms and Conditionx</a> adipisicing elit. Minima hic vero
+                    laboriosam id unde necessitatibus!
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./scripts.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

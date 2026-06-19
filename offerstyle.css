@@ -1,0 +1,320 @@
+/* =======================
+   GLOBAL
+======================= */
+
+body{
+    background-color:#f8f1e7;
+    overflow-x:hidden;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+h1,h2,h3,h4{
+    font-family:'Lilita One',sans-serif;
+}
+
+/* =======================
+   HERO SECTION
+======================= */
+
+.hero{
+    min-height:220px;
+
+    background:
+    radial-gradient(circle at 10% 20%,
+    rgba(255,255,255,.15) 0 140px,
+    transparent 140px),
+
+    radial-gradient(circle at 90% 30%,
+    rgba(255,255,255,.15) 0 120px,
+    transparent 120px),
+
+    #f5bd27;
+
+    position:relative;
+}
+
+.hero h1{
+    color:white;
+    font-size:2rem;
+    letter-spacing:2px;
+    text-align:center;
+    padding-top:35px;
+    margin-bottom:0;
+}
+
+/* =======================
+   TOGGLE BUTTON
+======================= */
+
+.switch-wrapper{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.deal-switch{
+    width:380px;
+    height:58px;
+    background:#efe7dd;
+    border-radius:40px;
+    padding:5px;
+    display:flex;
+}
+
+.switch-left{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#7c6b5f;
+    font-weight:700;
+}
+
+.switch-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#502314;
+    color:white;
+
+    border-radius:40px;
+
+    font-weight:700;
+}
+
+/* =======================
+   REWARD BOX
+======================= */
+
+.reward-box{
+    position:absolute;
+    right:0;
+    top:80px;
+
+    width:95px;
+    height:55px;
+
+    background:white;
+
+    border-radius:25px 0 0 25px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#ff8732;
+    font-size:22px;
+    font-weight:700;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+/* =======================
+   TOP DEALS
+======================= */
+
+.section{
+    background:#f8f1e7;
+    padding:50px 80px;
+}
+
+.section-title{
+    color:#502314;
+    font-size:3rem;
+    margin-bottom:25px;
+    font-weight:900;
+}
+
+.deals-row{
+    display:flex;
+    gap:25px;
+}
+
+.fries-box{
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 5px 18px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.fries-box:hover{
+    transform:translateY(-5px);
+}
+
+.fries-img{
+    width:100%;
+    max-width:500px;
+    height:250px;
+    object-fit:cover;
+    margin:0;
+}
+
+/* =======================
+   LIMITED TIME DEALS
+======================= */
+
+.bottom{
+    padding:50px 80px;
+
+    background:
+    linear-gradient(
+    to bottom,
+    #fff4e8,
+    #f2c18f
+    );
+}
+
+.tabs{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.active-tab{
+    background:white;
+
+    color:#502314;
+
+    padding:12px 30px;
+
+    border-radius:30px;
+
+    font-weight:700;
+}
+
+.inactive-tab{
+    color:#6c5b4d;
+    font-weight:700;
+}
+
+.tabs p{
+    width:100%;
+    margin-top:40px;
+    color:#502314;
+    font-size:18px;
+    font-weight:600;
+}
+
+/* =======================
+   HELP SECTION
+======================= */
+
+.top-header{
+    height:95px;
+    background:#efefef;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.help-icon{
+    width:50px;
+    height:50px;
+
+    border-radius:12px;
+
+    background:#82452e;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* =======================
+   LOYALTY
+======================= */
+
+.loyalty-section{
+    background:#7f2d1f;
+    padding:0;
+}
+
+.disclaimer{
+    background:white;
+    padding:15px;
+    text-align:center;
+    color:#502314;
+    font-size:14px;
+}
+.earncoinsec{
+    text-align: center;
+    background-color: #502314;
+    
+}
+
+/* =======================
+   NAVBAR MATCH
+======================= */
+
+/*nav{
+    background:#f8f1e7;
+    border-bottom:1px solid #ead8c8;
+}
+
+.customNavItem{
+    color:#502314;
+    text-decoration:none;
+    margin-left:15px;
+    font-weight:600;
+}*/
+
+.orangeText{
+    color:#ff8732;
+    font-weight:700;
+}
+
+.btnNoBorder{
+    border:none;
+    background:none;
+    color:#968f8d;
+    font-weight:600;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:992px){
+
+    .deals-row{
+        flex-direction:column;
+    }
+
+    .section{
+        padding:30px;
+    }
+
+    .bottom{
+        padding:30px;
+    }
+
+    .hero h1{
+        font-size:2.7rem;
+    }
+
+    .deal-switch{
+        width:95%;
+    }
+
+    .fries-img{
+        max-width:100%;
+    }
+}
